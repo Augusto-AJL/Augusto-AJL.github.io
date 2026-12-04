@@ -1,8 +1,5 @@
 # Augusto-AJL.github.io
 
-from pathlib import Path
-
-html = """<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
@@ -311,8 +308,3 @@ html = """<!DOCTYPE html>
   </main>
 </body>
 </html>
-"""
-
-path = Path("/mnt/data/curriculo_augusto_automacao_formatado.html")
-path.write_text(html, encoding="utf-8")
-print(f"Arquivo HTML criado: {path}")

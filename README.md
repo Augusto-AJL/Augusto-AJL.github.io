@@ -34,9 +34,9 @@ Endereço: Rio dos Cedros, Bairro Dolorata, Rua Duque de Caxias, 1010
 
 <section>
 <h2>Formação</h2>
-class="detail">Escola de Ensino Básico Professor Giovani Trentini</p></div>
-<div class="item"><strong>Ensino Médio Técnico em Administração</strong><p class="detail">2025 a 2027 — Concluindo</p><p 
 <div class="item"><strong>Ensino Fundamental</strong><p class="detail">2016 a 2024 — Concluído</p></div>
+<div class="item"><strong>Ensino Médio Técnico em Administração</strong><p class="detail">2025 a 2027 — Concluindo</p><p
+class="detail">Escola de Ensino Básico Professor Giovani Trentini</p></div>
 <div class="item"><strong>Auxiliar em Instalações Elétricas, Automação e Processos de Apoio Industrial — SENAI</strong><p class="detail">Janeiro de 2026 a dezembro de 2026 — Concluindo</p></div>
 <div class="item"><strong>Aprendizagem Industrial em Programador de Sistemas da Informação — SENAI</strong><p class="detail">Janeiro de 2025 a dezembro de 2025 — Concluído</p></div>
 <div class="item"><strong>Robotics 1-2-3 EDUCAR RDC</strong><p class="detail">2018 a 2022 — Concluído</p></div>
